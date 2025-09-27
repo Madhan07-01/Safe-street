@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Tailwind v4 Design Tokens */
+@theme {
+  --color-brand-green: #38A169;
+  --color-brand-blue: #2C69D3;
+  --color-brand-red: #E53E3E;
+  --color-brand-yellow: #F6E05E;
+  --color-brand-bg: #F7FAFC;
+  --color-brand-text: #2D3748;
+
+  --radius-card: 12px;
+  --shadow-card: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-brand-bg text-brand-text antialiased;
+}
+
+.card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+.rounded-card {
+  border-radius: var(--radius-card);
+}
+
+.btn {
+  @apply rounded-lg px-4 py-2 font-medium transition-colors;
+}
+
+.btn-primary { @apply bg-brand-blue text-white hover:bg-blue-600; }
+.btn-danger { @apply bg-brand-red text-white hover:bg-red-600; }
+.btn-success { @apply bg-brand-green text-white hover:bg-green-600; }
+.btn-warning { @apply bg-brand-yellow text-brand-text; }
